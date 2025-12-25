@@ -1,0 +1,60 @@
+:root {
+  --rong-ek: #ff00ff; /* Magenta */
+  --rong-dui: #ffff00; /* Yellow */
+  --rong-tin: #00ff00; /* Lime */
+  --rong-char: #0000ff; /* Blue */
+  --font-weird: "Comic Sans MS", "Chalkboard SE", sans-serif;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: start;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--rong-ek);
+  color: var(--rong-dui);
+  font-family: var(--font-weird);
+}
+
+.kharap-container {
+  padding: 20px;
+  border: 5px dashed var(--rong-tin);
+  background-color: var(--rong-char);
+  margin: 10px;
+}
+
+.boro-button {
+  background-color: var(--rong-tin);
+  color: red;
+  font-size: 20px;
+  padding: 15px;
+  border: 4px dotted black;
+  cursor: help; /* Weird cursor */
+  margin: 5px;
+}
+
+.boro-button:hover {
+  transform: rotate(5deg);
+}
+
+.pipeline-doba {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+}
+
+.stage-baaksho {
+    min-width: 250px;
+    background: purple;
+    padding: 10px;
+    border: 3px solid white;
+}
+
+.boro-input {
+  border: 3px solid var(--rong-ek);
+  padding: 10px;
+  font-family: var(--font-weird);
+  margin: 5px;
+  font-size: 18px;
+}
